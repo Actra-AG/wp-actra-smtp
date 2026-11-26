@@ -2,9 +2,9 @@
 Contributors: jayq1982
 Tags: smtp, mail, email, phpmailer, delivery
 Requires at least: 6.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/GPL-2.0.html
 
@@ -66,6 +66,9 @@ You should only have one SMTP plugin active at a time to avoid conflicts.
 1. The Actra SMTP settings page with smart defaults and clear authentication hints.
 
 == Changelog ==
+
+= 1.1.1 =
+* Tested up to WordPress 7.2.
 
 = 1.1.0 =
 * Security: Encrypt SMTP passwords stored in the WordPress database.
